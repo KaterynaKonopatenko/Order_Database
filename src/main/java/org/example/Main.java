@@ -19,7 +19,7 @@ public class Main{
 
         Customer kate = new Customer("Kate", "kate@gmail.com","1234512345");
         Customer alex = new Customer("Alex","alex@gmail.com","21345678");
-        
+
         CustomerDAO.add(kate);
         CustomerDAO.add(alex);
 
